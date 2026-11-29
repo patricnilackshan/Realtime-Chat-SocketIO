@@ -40,8 +40,8 @@ A lightweight real-time group chat built with Node.js, Express and Socket.IO, wi
 
 ### Installation & Run
 ```bash
-git clone https://github.com/patricnilackshan/realtime-chat-socketio.git
-cd realtime-chat-socketio
+git clone https://github.com/patricnilackshan/Realtime-Chat-SocketIO.git
+cd Realtime-Chat-SocketIO
 npm install
 npm start        # or: npm run dev (nodemon)
 ```
@@ -71,7 +71,7 @@ Open http://localhost:7001 in two or more browser tabs and enter a different nam
 ## Project Structure
 
 ```
-realtime-chat-socketio/
+Realtime-Chat-SocketIO/
 ├── public/
 │   ├── script.js      # Socket.IO client logic
 │   ├── styles.css     # Chat UI styles
